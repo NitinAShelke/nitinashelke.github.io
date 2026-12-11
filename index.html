@@ -4,392 +4,402 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Nitin Arvind Shelke</title>
-<meta name="claude:search" content="A personal academic and professional portfolio website for an AI researcher and professor. Visitors read the biography, experience timeline, industry projects, searchable publication list, patents, invited talks, student supervision, awards and contact details. Deep navy hero with a glowing neural-network illustration, bold display type and teal, yellow and red accents. Also called a faculty homepage, CV website or researcher profile.">
-<meta name="description" content="Dr. Nitin Arvind Shelke — Associate Professor at Bennett University, AI researcher, Chief AI Strategist and corporate trainer in GenAI, LLMs, Machine Learning, Deep Learning and NLP.">
+<meta name="claude:search" content="A light, elegant faculty homepage for an AI researcher and associate professor. A portrait frame sits beside the name and biography, followed by quiet statistics, research interests, education and career timeline, projects, a filterable publication list, patents, talks, supervision, awards and contact. White pages, refined serif headings and a deep burgundy accent, like a top university faculty profile.">
+<meta name="description" content="Dr. Nitin Arvind Shelke — Associate Professor, Bennett University. Research in Agentic AI, Generative AI, LLMs, Machine Learning, Deep Learning and NLP.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--navy:#0b1433;--blue:#3b4fd8;--teal:#4fc1c6;--yel:#f7e463;--red:#e8452c;--bg:light-dark(#f5f6fb,#0b1433);--bg2:light-dark(#ffffff,#111c45);--ink:light-dark(#0e1530,#e9ecf8);--mut:light-dark(#4c5675,#a9b1d0);--line:light-dark(#dde1ee,#25306a)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141118);--bg2:light-dark(#f8f6f7,#1c1820);--card:light-dark(#ffffff,#1f1a23);--ink:light-dark(#1b1a22,#ece8ee);--mut:light-dark(#5f5b6b,#ada6b5);--line:light-dark(#e9e4e8,#2f2833);--acc:light-dark(#8b1e3f,#f08aa8);--tint:light-dark(#f7eef1,#2a1c24);--sh:light-dark(0 20px 50px -24px #3b0d1d33,0 20px 50px -24px #000a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
-h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;margin-bottom:8px}
-h3{font-size:19px;font-weight:700}
-a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
-section{padding:clamp(56px,8vw,96px) 0;scroll-margin-top:60px}
-.lead{color:var(--mut);max-width:68ch;margin:0 0 32px}
-.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
-:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.08;margin:0}
+h2{font-size:clamp(36px,4.6vw,52px)}
+h3{font-size:24px;font-weight:700}
+a{color:var(--acc)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(18px,4vw,36px)}
+section{padding:clamp(64px,8vw,110px) 0;scroll-margin-top:64px}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 48px;align-items:end;margin-bottom:clamp(32px,5vw,56px);padding-bottom:22px;border-bottom:1px solid var(--line)}
+.sh .k{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:21px;color:var(--acc);margin-bottom:6px}
+.sh p{margin:0;color:var(--mut);font-size:16.5px;max-width:60ch}
+@media(max-width:800px){.sh{grid-template-columns:1fr}}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}
+.scroll{overflow-x:auto}html{scroll-padding-top:70px;scroll-behavior:smooth}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:20;background:#0b1433ee;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}
-nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
-nav .brand{font:800 18px "Red Hat Display",sans-serif;text-decoration:none;white-space:nowrap}
-nav .brand b{color:var(--teal)}
-nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
-nav .links a{flex:none;text-decoration:none;font-size:14.5px;padding:10px 12px;border-radius:8px;color:#cdd3ee}
-nav .links a:hover{background:#ffffff14;color:#fff}
+.nav{position:sticky;top:0;z-index:30;background:light-dark(#fffffff0,#141118f0);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.s{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.nav .lg{font:700 22px "Cormorant Garamond",serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav .lg span{color:var(--acc)}
+.nav .ln{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.nav .ln a{flex:none;color:var(--mut);text-decoration:none;font-size:14px;font-weight:500;padding:10px 10px;position:relative}
+.nav .ln a::after{content:"";position:absolute;left:10px;right:10px;bottom:6px;height:1px;background:var(--acc);transform:scaleX(0);transition:transform .3s}
+.nav .ln a:hover{color:var(--ink)}.nav .ln a:hover::after{transform:none}
+@media(max-width:640px){.nav .lg{display:none}.nav .ln{margin-left:0}}
 </style>
-<nav aria-label="Main">
-  <div class="wrap">
-    <a class="brand" href="#top">Nitin <b>Shelke</b></a>
-    <div class="links">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#talks">Talks</a><a href="#students">Students</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
-    </div>
-  </div>
-</nav>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="lg" href="#top">Nitin Arvind <span>Shelke</span></a>
+  <nav class="ln" aria-label="Sections"><a href="#about">About</a><a href="#experience">Career</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#talks">Talks</a><a href="#students">Supervision</a><a href="#awards">Honours</a><a href="#contact">Contact</a></nav>
+</div></header>
 
 <style>
-.hero{background:var(--navy);color:#fff;padding:clamp(40px,6vw,72px) 0 0;position:relative;overflow:hidden}
-.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center}
-.hero .tag{display:inline-block;background:#ffffff14;border:1px solid #ffffff26;border-radius:99px;padding:6px 14px;font-size:14px;color:#cfe;margin-bottom:20px}
-.hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;letter-spacing:-.01em}
-.hero .role{font:700 clamp(19px,2.2vw,24px) "Red Hat Display",sans-serif;color:var(--yel);margin:14px 0 10px}
-.hero p{color:#c3cae6;max-width:56ch;margin:0 0 26px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--red);color:#fff}
-.btn.alt{background:transparent;border:1.5px solid #ffffff55}
-.btn:hover{filter:brightness(1.1)}
-.art svg{width:100%;height:auto;display:block}
-.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:clamp(36px,5vw,56px);border-top:1px solid #ffffff22}
-.stats div{padding:22px 14px 26px;border-right:1px solid #ffffff1a}
-.stats div:last-child{border:0}
-.stats b{display:block;font:800 clamp(28px,3.6vw,42px)/1 "Red Hat Display",sans-serif}
-.stats span{font-size:14px;color:#aeb6d8}
-.stats div:nth-child(1) b{color:var(--teal)}.stats div:nth-child(2) b{color:var(--yel)}.stats div:nth-child(3) b{color:var(--red)}
-.pulse{animation:pulse 3.2s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.35}}
-@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.art{order:-1;max-width:520px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats div:nth-child(3){border-right:0}.stats div{border-bottom:1px solid #ffffff1a}}
+.hero{position:relative;padding:clamp(48px,7vw,96px) 0 clamp(40px,5vw,64px);background:linear-gradient(180deg,var(--tint),var(--bg) 85%)}
+.hg{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:center}
+.hero .eb{font-size:14.5px;font-weight:600;color:var(--acc);display:flex;align-items:center;gap:12px}
+.hero .eb::before{content:"";width:36px;height:1px;background:var(--acc)}
+.hero h1{font-size:clamp(34px,4.3vw,58px);white-space:nowrap;letter-spacing:-.01em;margin:18px 0 10px}
+.hero .rl{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(22px,2.4vw,28px);color:var(--mut);line-height:1.35}
+.hero p{font-size:17px;color:var(--mut);max-width:58ch;margin:22px 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--acc);color:light-dark(#fff,#141118);text-decoration:none;font-weight:600;font-size:15px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px #8b1e3f88}
+.btn.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.o:hover{border-color:var(--acc);box-shadow:none}
+.lk{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:30px;font-size:14px}
+.lk a{color:var(--mut);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.lk a:hover{color:var(--acc)}
+.lk svg{width:16px;height:16px;color:var(--acc)}
+.pt{position:relative;justify-self:center;width:min(100%,340px);padding:0 16px 16px 0}
+.pt::before{content:"";position:absolute;inset:16px 0 0 16px;border-radius:22px;background:var(--acc);opacity:.9}
+.pt .fr{position:relative;aspect-ratio:366/464;border-radius:22px;overflow:hidden;border:6px solid var(--card);box-shadow:var(--sh);background:#e9e9e7}
+.pt .fr img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:880px){.hg{grid-template-columns:1fr}.hero h1{white-space:normal;font-size:clamp(34px,9vw,52px)}.pt{width:min(72%,280px);order:-1;justify-self:start}}
+.st{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.st div{padding:24px 12px;text-align:center;border-right:1px solid var(--line)}
+.st div:last-child{border:0}
+.st b{display:block;font:700 clamp(36px,4vw,48px)/1 "Cormorant Garamond",serif;color:var(--acc)}
+.st span{font-size:13px;color:var(--mut)}
+@media(max-width:760px){.st{grid-template-columns:repeat(3,minmax(0,1fr))}.st div:nth-child(3){border-right:0}.st div:nth-child(-n+3){border-bottom:1px solid var(--line)}}
 </style>
-<header class="hero" id="top">
+<section class="hero" id="top">
   <div class="wrap">
-    <div class="grid">
-      <div>
-        <span class="tag">Associate Professor · Bennett University (Times of India Group)</span>
+    <div class="hg">
+      <div class="rv">
+        <span class="eb">Associate Professor · AI Specialization Head</span>
         <h1>Dr. Nitin Arvind Shelke</h1>
-        <div class="role">AI Researcher · Chief AI Strategist · Corporate Trainer</div>
-        <p>Over 14 years across teaching, corporate training, industry and research. I work on Agentic AI, Generative AI, LLMs, Machine Learning, Deep Learning and NLP, and build AI systems for manufacturing, healthcare and multimedia security.</p>
+        <div class="rl">Academician | AI Strategist and Consultant Data Scientist | Corporate Trainer | Industry Mentor | AI Researcher | Senior Member IEEE</div>
+        <p>For over 14 years I have worked across teaching, research, industry consulting and corporate training, with a focus on Agentic AI, Generative AI, Large Language Models, Machine Learning, Deep Learning and NLP.</p>
         <div class="btns">
-          <a class="btn" href="#contact">Get in touch</a>
-          <a class="btn alt" href="#publications">View publications</a>
+          <a class="btn" href="#publications">View publications</a>
+          <a class="btn o" href="#contact">Contact</a>
+        </div>
+        <div class="lk">
+          <a href="mailto:nitin.shelke@bennett.edu.in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>nitin.shelke@bennett.edu.in</a>
+          <a href="mailto:nitinashelke@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>nitinashelke@gmail.com</a>
+          <a href="https://www.linkedin.com/in/nitinarvindshelke"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>LinkedIn</a>
+          <a href="https://orcid.org/0000-0002-4801-1345"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 8v9M12 8h2a4.5 4.5 0 0 1 0 9h-2z"/></svg>ORCID</a>
+          <a href="https://www.scopus.com/authid/detail.uri?authorId=57191609793"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5h16v14z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Scopus</a>
         </div>
       </div>
-      <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 560 420">
-          <defs>
-            <radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3b4fd8" stop-opacity=".55"/><stop offset="1" stop-color="#3b4fd8" stop-opacity="0"/></radialGradient>
-          </defs>
-          <circle cx="290" cy="210" r="210" fill="url(#g)"/>
-          <g id="edges" stroke-width="1.2" fill="none"></g>
-          <g id="nodes"></g>
-          <g font-family="Red Hat Text,sans-serif" font-size="13" fill="#c3cae6">
-            <text x="40" y="402">input</text><text x="250" y="402">hidden layers</text><text x="470" y="402">output</text>
-          </g>
-          <g font-family="Red Hat Display,sans-serif" font-weight="700" font-size="14">
-            <rect x="388" y="26" width="132" height="32" rx="16" fill="#e8452c"/><text x="454" y="47" fill="#fff" text-anchor="middle">GenAI · LLMs</text>
-            <rect x="20" y="20" width="118" height="32" rx="16" fill="#f7e463"/><text x="79" y="41" fill="#0b1433" text-anchor="middle">Deep Learning</text>
-            <rect x="200" y="350" width="80" height="30" rx="15" fill="#4fc1c6"/><text x="240" y="370" fill="#0b1433" text-anchor="middle">NLP</text>
-          </g>
-        </svg>
+      <div class="pt rv">
+        <div class="fr"><img src="data:image/jpeg;base64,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" alt="Portrait of Dr. Nitin Arvind Shelke" width="366" height="464"></div>
       </div>
     </div>
-    <div class="stats">
-      <div><b>14+</b><span>years of experience</span></div>
-      <div><b>71</b><span>research publications</span></div>
-      <div><b>334</b><span>Google Scholar citations</span></div>
-      <div><b>10</b><span>patents granted, published or filed</span></div>
-      <div><b>9</b><span>h-index</span></div>
-      <div><b>29</b><span>invited talks and workshops</span></div>
+    <div class="st rv">
+      <div><b data-n="14" data-s="+">14+</b><span>Years of experience</span></div>
+      <div><b data-n="71">71</b><span>Publications</span></div>
+      <div><b data-n="334">334</b><span>Citations</span></div>
+      <div><b data-n="9">9</b><span>h-index</span></div>
+      <div><b data-n="10">10</b><span>Patents</span></div>
+      <div><b data-n="29">29</b><span>Invited talks</span></div>
     </div>
   </div>
-</header>
+</section>
 
 <style>
-.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 26px}
-.chips span{background:var(--bg2);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14.5px}
-.chips.hot span{background:var(--blue);border-color:var(--blue);color:#fff}
-.edu{display:grid;gap:14px}
-.edu div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px}
-.edu .yr{grid-row:span 3;font:800 26px/1 "Red Hat Display",sans-serif;color:var(--red)}
-.edu small{color:var(--mut);font-size:14px}
-@media(max-width:860px){.about{grid-template-columns:1fr}}
+.ab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
+.ab .q{font:500 italic clamp(24px,2.6vw,30px)/1.4 "Cormorant Garamond",serif;color:var(--ink);margin:0 0 22px;padding-left:22px;border-left:2px solid var(--acc)}
+.ab p{color:var(--mut);margin:0 0 16px}
+.ri{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.ri div{padding:18px 16px 18px 0;border-bottom:1px solid var(--line)}
+.ri div:nth-child(odd){padding-right:24px;border-right:1px solid var(--line)}.ri div:nth-child(even){padding-left:24px}
+.ri b{display:block;font:700 21px "Cormorant Garamond",serif}
+.ri span{font-size:14px;color:var(--mut)}
+.skg{display:grid;gap:18px;margin-top:28px}.skg b{display:block;font-size:13px;font-weight:600;color:var(--acc);margin-bottom:8px}.sk{display:flex;flex-wrap:wrap;gap:8px}
+.sk span{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13.5px;color:var(--mut)}
+@media(max-width:860px){.ab{grid-template-columns:1fr}}
 </style>
 <section id="about">
-  <div class="wrap about">
-    <div>
-      <h2>About me</h2>
-      <p class="lead">I am an education professional with a BE, M.Tech and Ph.D. in Computer Science and Engineering. Alongside my academic role at Bennett University, I consult for industry on AI automation and train corporate teams in data science, machine learning and generative AI. I enjoy turning research ideas into working systems and helping students and professionals build real skills in Python and AI.</p>
-      <h3>Research areas</h3>
-      <div class="chips hot"><span>Agentic AI</span><span>Generative AI</span><span>Large Language Models</span><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>Data Science</span><span>Computer Vision</span><span>Multimedia Security</span></div>
-      <h3>Languages and libraries</h3>
-      <div class="chips"><span>Python</span><span>NLTK</span><span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>Matplotlib</span><span>Seaborn</span><span>Keras</span><span>TensorFlow</span><span>FastAPI</span><span>RAG</span><span>C</span><span>MySQL</span><span>MongoDB</span><span>LaTeX</span></div>
-      <h3>Highlights</h3>
-      <div class="chips"><span>GATE qualified 2012–14 (93.47 percentile)</span><span>GATE qualified 2014–16 (92.63 percentile)</span><span>6 Ph.D. scholars guiding</span><span>7 M.Tech scholars guided</span></div>
-    </div>
-    <div>
-      <h3 style="margin-bottom:14px">Education</h3>
-      <div class="edu">
-        <div><span class="yr">2021</span><b>Ph.D., Computer Science and Engineering</b><span>Thapar Institute of Engineering &amp; Technology, Patiala, Punjab</span><small>CGPA 8.00 (coursework)</small></div>
-        <div><span class="yr">2014</span><b>M.Tech, Computer Science and Engineering</b><span>Government College of Engineering (Autonomous), Amravati</span><small>CGPA 8.48 / 84.80%</small></div>
-        <div><span class="yr">2011</span><b>BE, Computer Science and Engineering</b><span>SGBAU Amravati, Maharashtra</span><small>72.88% (degree) · 73.50% (aggregate)</small></div>
-        <div><span class="yr">2007</span><b>HSC / 12th</b><span>Shivaji Education, Amravati, Maharashtra</span><small>87.66% (PCM)</small></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-.band{background:var(--bg2);border-block:1px solid var(--line)}
-.tl{display:grid;gap:0;border-left:3px solid var(--line);margin-left:8px}
-.tl div{position:relative;padding:0 0 28px 28px}
-.tl div::before{content:"";position:absolute;left:-10px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--bg2);border:3px solid var(--teal)}
-.tl div:first-child::before{background:var(--red);border-color:var(--red)}
-.tl .when{font-size:14px;color:var(--mut)}
-.tl p{margin:2px 0 0;color:var(--mut)}
-.xp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
-.trainer{display:grid;gap:10px;list-style:none;padding:0;margin:14px 0 0}
-.trainer li{padding:12px 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font-size:15.5px}
-.trainer li b{display:block;font-size:13.5px;color:var(--red);font-weight:600}
-@media(max-width:860px){.xp{grid-template-columns:1fr}}
-</style>
-<section id="experience" class="band">
   <div class="wrap">
-    <h2>Experience</h2>
-    <p class="lead">Full-time academic and research roles since 2012, alongside freelance corporate training for organisations in India and the USA.</p>
-    <div class="xp">
-      <div class="tl" id="tl"></div>
-      <div>
-        <h3>Corporate training and freelance</h3>
-        <ul class="trainer" id="trainer"></ul>
+    <div class="sh rv"><div><span class="k">About</span><h2>Research and teaching</h2></div><p>Connecting rigorous research with real-world AI systems in manufacturing, healthcare and multimedia security.</p></div>
+    <div class="ab">
+      <div class="rv">
+        <p class="q">I believe the best AI research is the kind that leaves the lab, and the best teaching is the kind that prepares people to build it.</p>
+        <p>I am an Associate Professor and AI Specialization Head at Bennett University, with a BE, M.Tech and Ph.D. in Computer Science and Engineering. My doctoral research at Thapar Institute developed machine-learning techniques to detect and localise multiple forgeries in digital video.</p>
+        <p>Alongside my academic role, I serve as Chief AI Strategist at Apexire and as a consultant data scientist, building predictive maintenance systems and GenAI assistants for manufacturing. I also train corporate teams at organisations including Samsung Display, Analytics Vidhya, OdinSchool and Learntek (USA).</p>
+        <p>I qualified GATE twice (93.47 and 92.63 percentile), currently guide six Ph.D. scholars and have supervised seven M.Tech theses.</p>
+      </div>
+      <div class="rv">
+        <div class="ri">
+          <div><b>Agentic AI</b><span>Autonomous, tool-using AI agents</span></div>
+          <div><b>Generative AI &amp; LLMs</b><span>RAG, transformers, chatbots</span></div>
+          <div><b>Machine Learning</b><span>Predictive modelling and analytics</span></div>
+          <div><b>Deep Learning</b><span>CNNs, RNNs, GANs</span></div>
+          <div><b>Natural Language Processing</b><span>Sentiment, summarisation, emotion</span></div>
+          <div><b>Computer Vision</b><span>Medical and video imaging</span></div>
+          <div><b>Multimedia Security</b><span>Forgery and deepfake detection</span></div>
+          <div><b>Data Science</b><span>EDA, visualisation, insight</span></div>
+        </div>
+        <div class="skg"><div><b>Generative AI &amp; agents</b><div class="sk"><span>LangChain</span><span>LlamaIndex</span><span>LangGraph</span><span>CrewAI</span><span>AutoGen</span><span>Hugging Face Transformers</span><span>OpenAI API</span><span>Ollama</span><span>Prompt engineering</span><span>Fine-tuning (LoRA / PEFT)</span></div></div><div><b>Retrieval &amp; vector databases</b><div class="sk"><span>RAG</span><span>FAISS</span><span>ChromaDB</span><span>Pinecone</span><span>Vector embeddings</span></div></div><div><b>Machine &amp; deep learning</b><div class="sk"><span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span><span>OpenCV</span><span>NLTK</span><span>spaCy</span></div></div><div><b>Data &amp; deployment</b><div class="sk"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>FastAPI</span><span>Streamlit</span><span>Docker</span><span>Git</span><span>MySQL</span><span>MongoDB</span><span>LaTeX</span></div></div></div>
       </div>
     </div>
   </div>
 </section>
 
 <style>
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
-.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
-.card .org{font-size:14px;font-weight:600;color:var(--blue)}
-:root[data-theme=dark] .card .org{color:var(--teal)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card .org{color:var(--teal)}}
-.card p{margin:0;color:var(--mut);font-size:15.5px}
-.card .tools{margin-top:auto;padding-top:10px;font-size:13.5px;color:var(--mut)}
-.card .mod{font-size:14px}
+.alt{background:var(--bg2)}
+.xg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
+.xg h3{margin-bottom:18px}
+.tl{position:relative;display:grid}
+.tl::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;width:1px;background:var(--line)}
+.tl div{position:relative;padding:0 0 26px 34px}
+.tl div::before{content:"";position:absolute;left:0;top:9px;width:11px;height:11px;border-radius:50%;background:var(--bg2);border:1.5px solid var(--acc)}
+.tl div:first-child::before{background:var(--acc)}
+.tl .when{font-size:13.5px;color:var(--acc);font-weight:600}
+.tl h3{font-size:22px;margin:2px 0 2px}
+.tl p{margin:0;color:var(--mut);font-size:15px}
+.edu{display:grid;gap:0}
+.edu div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px}
+.edu div:first-child{padding-top:0}
+.edu .yr{font:700 24px/1.1 "Cormorant Garamond",serif;color:var(--acc)}
+.edu b{display:block;font-weight:600;font-size:15.5px}
+.edu small{color:var(--mut);font-size:14px}
+.trw{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
+.trainer{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0 28px}
+.trainer li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.trainer li b{display:block;font-size:12.5px;font-weight:600;color:var(--acc)}
+@media(max-width:860px){.xg{grid-template-columns:1fr}}
+</style>
+<section id="experience" class="alt">
+  <div class="wrap">
+    <div class="sh rv"><div><span class="k">Career</span><h2>Experience and education</h2></div><p>Full-time academic and research appointments since 2012, alongside freelance corporate training in India and the USA.</p></div>
+    <div class="xg">
+      <div class="rv"><h3>Appointments</h3><div class="tl" id="tl"></div></div>
+      <div class="rv"><h3>Education</h3>
+        <div class="edu">
+          <div><span class="yr">2021</span><span><b>Ph.D., Computer Science &amp; Engineering</b><small>Thapar Institute of Engineering &amp; Technology, Patiala</small></span></div>
+          <div><span class="yr">2014</span><span><b>M.Tech, Computer Science &amp; Engineering</b><small>Government College of Engineering (Autonomous), Amravati · CGPA 8.48</small></span></div>
+          <div><span class="yr">2011</span><span><b>BE, Computer Science &amp; Engineering</b><small>SGBAU Amravati · 72.88%</small></span></div>
+          <div><span class="yr">2007</span><span><b>Higher Secondary (PCM)</b><small>Shivaji Education, Amravati · 87.66%</small></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="trw rv"><h3>Corporate training and freelance engagements</h3><ul class="trainer" id="trainer"></ul></div>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 26px;display:flex;flex-direction:column;gap:8px;transition:transform .35s,box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sh);border-color:transparent}
+.card .org{font-size:13px;font-weight:600;color:var(--acc)}
+.card h3{font-size:24px}
+.card .mod{font:italic 500 17px "Cormorant Garamond",serif;color:var(--mut)}
+.card p{margin:4px 0 0;font-size:15px;color:var(--mut)}
+.card .tools{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mut)}
 </style>
 <section id="projects">
   <div class="wrap">
-    <h2>Industry and research projects</h2>
-    <p class="lead">AI automation for manufacturing, plant-floor GenAI assistants and forensic video analysis.</p>
-    <div class="cards" id="proj"></div>
+    <div class="sh rv"><div><span class="k">Projects</span><h2>Selected work</h2></div><p>Industry AI systems for manufacturing, and doctoral research in multimedia forensics.</p></div>
+    <div class="cards rv" id="proj"></div>
   </div>
 </section>
 
 <style>
-.pubhead{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
-.tabs{display:flex;flex-wrap:wrap;gap:8px}
-.tabs button{font:600 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
-:root[data-theme=dark] .tabs button[aria-pressed=true]{background:var(--teal);color:var(--navy);border-color:var(--teal)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tabs button[aria-pressed=true]{background:var(--teal);color:var(--navy);border-color:var(--teal)}}
-.tabs small{opacity:.7;margin-left:4px}
-#q{flex:1 1 220px;font:16px "Red Hat Text",sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
-.pubs{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.pubs li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:16px 18px;background:var(--bg);border:1px solid var(--line);border-radius:12px}
-.pubs .y{font:800 17px "Red Hat Display",sans-serif;color:var(--red)}
-.pubs .t{font-weight:600}
-.pubs .a{font-size:14.5px;color:var(--mut)}
-.pubs .v{font-size:14.5px}
-.pubs .if{display:inline-block;font-size:12.5px;font-weight:600;background:var(--yel);color:var(--navy);border-radius:6px;padding:1px 8px;margin-left:6px}
-.pubs mark{background:none;color:inherit;font-weight:700}
-#none{color:var(--mut);display:none}
-.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:4px 0 8px}
-.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin-bottom:26px}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.bar{display:flex;height:6px;border-radius:3px;overflow:hidden;margin-bottom:12px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--mut);margin-bottom:26px}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
+.pubhead{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;flex-wrap:wrap;gap:0 4px}
+.tabs button{font:500 14.5px Inter,sans-serif;min-height:46px;padding:0 12px;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;background:none;color:var(--mut);cursor:pointer}
+.tabs button[aria-pressed=true]{color:var(--acc);border-color:var(--acc)}
+.tabs small{margin-left:6px;opacity:.7}
+#q{flex:0 1 300px;font:15px Inter,sans-serif;min-height:42px;padding:0 16px;margin-bottom:8px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.pubs .y{font:700 24px/1.1 "Cormorant Garamond",serif;color:var(--acc)}
+.pubs .t{font:700 20px/1.3 "Cormorant Garamond",serif}
+.pubs .a{font-size:14px;color:var(--mut);margin-top:4px}
+.pubs .v{font-size:14px;font-style:italic;color:var(--mut)}
+.pubs .if{font-style:normal;display:inline-block;font-size:11.5px;font-weight:600;color:var(--acc);background:var(--tint);border-radius:999px;padding:1px 10px;margin-left:8px}
+.pubs mark{background:none;color:var(--ink);font-weight:600}
+#none{color:var(--mut);display:none;padding:20px 0}
+@media(max-width:560px){.pubs li{grid-template-columns:1fr;gap:2px}}
 </style>
-<section id="publications" class="band">
+<section id="publications" class="alt">
   <div class="wrap">
-    <h2>Publications</h2>
-    <p class="lead">71 papers in SCI/SCIE and Scopus journals and international conferences, from video forgery detection to medical imaging, sentiment analysis and LLM-era multimodal systems.</p>
-    <div class="bar" id="bar"></div>
-    <div class="legend" id="legend"></div>
-    <div class="pubhead">
-      <div class="tabs" id="tabs" role="group" aria-label="Filter publications"></div>
-      <input id="q" type="search" placeholder="Search titles, authors, venues…" aria-label="Search publications">
+    <div class="sh rv"><div><span class="k">Research</span><h2>Publications</h2></div><p>71 papers in SCI/SCIE and Scopus-indexed journals and international conferences. Filter by type, or search by title, co-author, venue or year.</p></div>
+    <div class="rv">
+      <div class="bar" id="bar"></div>
+      <div class="legend" id="legend"></div>
+      <div class="pubhead">
+        <div class="tabs" id="tabs" role="group" aria-label="Filter publications"></div>
+        <input id="q" type="search" placeholder="Search publications" aria-label="Search publications">
+      </div>
+      <ul class="pubs" id="pubs"></ul>
+      <p id="none">No publications match that search.</p>
     </div>
-    <ul class="pubs" id="pubs"></ul>
-    <p id="none">No publications match that search.</p>
   </div>
 </section>
 
 <style>
-.pat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
-.pat .card b.big{font:800 40px/1 "Red Hat Display",sans-serif}
-.pat ul{margin:4px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
-.pat li{margin-bottom:8px}
-.pat li b{color:var(--ink);font-weight:600}
+.pat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
+.pat>div{border-top:2px solid var(--acc);padding-top:20px}
+.pat .n{display:flex;align-items:baseline;gap:12px;margin-bottom:12px}
+.pat .n b{font:700 52px/1 "Cormorant Garamond",serif;color:var(--acc)}
+.pat ul{list-style:none;margin:0;padding:0}
+.pat li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:500}
+.pat li span{display:block;font-weight:400;color:var(--mut);font-size:13.5px}
+@media(max-width:860px){.pat{grid-template-columns:1fr}}
 </style>
 <section id="patents">
   <div class="wrap">
-    <h2>Patents</h2>
-    <p class="lead">Two granted patents (India and Australia), three published and five filed Indian applications.</p>
-    <div class="pat">
-      <div class="card"><b class="big" style="color:var(--red)">2</b><h3>Granted</h3><ul>
-        <li><b>Low Power Adaptive Filter Architecture for ECG Signal</b><br>Indian Patent · Application No. 201821017541 A · Published 1 June 2018 · Granted 23 July 2024</li>
-        <li><b>A System for Controlling Traffic Based on Artificial Intelligence and Machine Learning</b><br>Australian Patent No. AU 2021102346 · Granted 2 June 2021</li></ul></div>
-      <div class="card"><b class="big" style="color:var(--blue)">3</b><h3>Published (India)</h3><ul>
-        <li><b>Digital Video Security Using Optimized and Hybrid-Based Novel Watermarking System</b><br>201621036611 A · 18 November 2016</li>
-        <li><b>Adaptive Algorithms for Deep Fake Detection in Multimedia</b><br>202411020569 · 16 August 2024</li>
-        <li><b>AI-Driven Predictive Analytics for Smart Grid Optimization and Load Balancing</b><br>202541018635 · 14 March 2025</li></ul></div>
-      <div class="card"><b class="big" style="color:var(--teal)">5</b><h3>Filed (India)</h3><ul>
-        <li><b>Efficient Data Streaming Techniques for Online Gaming</b> · 202411012641</li>
-        <li><b>Behavioral Biometrics for Cheater Detection in Online Gaming</b> · 20241101264</li>
-        <li><b>System for Creating Virtual Reality Corporate Training Programs</b> · 202411022585</li>
-        <li><b>Affective Computing for Player Emotion Recognition in Online Gaming</b> · 202411022572</li>
-        <li><b>Method for Generating Augmented Reality Job Training Simulations</b> · 202411023075</li></ul></div>
+    <div class="sh rv"><div><span class="k">Innovation</span><h2>Patents</h2></div><p>Granted patents in India and Australia, with further applications published and filed.</p></div>
+    <div class="pat rv">
+      <div><div class="n"><b>2</b><h3>Granted</h3></div><ul>
+        <li>Low Power Adaptive Filter Architecture for ECG Signal<span>Indian Patent 201821017541 A · Granted 23 July 2024</span></li>
+        <li>A System for Controlling Traffic Based on Artificial Intelligence and Machine Learning<span>Australian Patent AU 2021102346 · Granted 2 June 2021</span></li></ul></div>
+      <div><div class="n"><b>3</b><h3>Published</h3></div><ul>
+        <li>Digital Video Security Using Optimized and Hybrid-Based Novel Watermarking System<span>201621036611 A · 18 November 2016</span></li>
+        <li>Adaptive Algorithms for Deep Fake Detection in Multimedia<span>202411020569 · 16 August 2024</span></li>
+        <li>AI-Driven Predictive Analytics for Smart Grid Optimization and Load Balancing<span>202541018635 · 14 March 2025</span></li></ul></div>
+      <div><div class="n"><b>5</b><h3>Filed</h3></div><ul>
+        <li>Efficient Data Streaming Techniques for Online Gaming<span>202411012641</span></li>
+        <li>Behavioral Biometrics for Cheater Detection in Online Gaming<span>20241101264</span></li>
+        <li>System for Creating Virtual Reality Corporate Training Programs<span>202411022585</span></li>
+        <li>Affective Computing for Player Emotion Recognition in Online Gaming<span>202411022572</span></li>
+        <li>Method for Generating Augmented Reality Job Training Simulations<span>202411023075</span></li></ul></div>
     </div>
   </div>
 </section>
 
 <style>
-.talks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}
-.talks li{padding:16px 18px;border-radius:12px;background:var(--bg);border:1px solid var(--line);display:grid;gap:4px}
-.talks .d{font-size:13.5px;font-weight:600;color:var(--red)}
-.talks .h{font-weight:600}
-.talks .o{font-size:14.5px;color:var(--mut)}
-#more{margin-top:20px;font:600 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 20px;border-radius:10px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.talks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.talks li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.talks .d{font-size:13px;color:var(--acc);font-weight:600;padding-top:3px}
+.talks .h{display:block;font:700 19px/1.3 "Cormorant Garamond",serif}
+.talks .o{font-size:14px;color:var(--mut)}
+#more{margin-top:28px;font:600 14.5px Inter,sans-serif;min-height:48px;padding:0 26px;border-radius:999px;border:1px solid var(--acc);background:transparent;color:var(--acc);cursor:pointer;transition:background .25s,color .25s}
+#more:hover{background:var(--acc);color:light-dark(#fff,#141118)}
+@media(max-width:860px){.talks{grid-template-columns:1fr}}
+@media(max-width:480px){.talks li{grid-template-columns:1fr;gap:2px}}
 </style>
-<section id="talks" class="band">
+<section id="talks" class="alt">
   <div class="wrap">
-    <h2>Invited talks and workshops</h2>
-    <p class="lead">Expert sessions for faculty development programmes, IITs and NITs, MeitY and AICTE initiatives, Analytics Vidhya and corporate teams such as Samsung Display.</p>
-    <ul class="talks" id="talklist"></ul>
-    <button id="more" type="button">Show all 29 sessions</button>
+    <div class="sh rv"><div><span class="k">Speaking</span><h2>Invited talks and workshops</h2></div><p>Expert sessions for IIT Kanpur, NIT Kurukshetra, NIT Warangal, MeitY, AICTE, ATAL and TEQIP-III programmes, Analytics Vidhya and Samsung Display.</p></div>
+    <div class="rv"><ul class="talks" id="talklist"></ul><button id="more" type="button">Show all 29 sessions</button></div>
   </div>
 </section>
 
 <style>
-.stu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th{text-align:left;font-size:13.5px;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--line)}
-td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.stu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,56px)}
+.stu h3{margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font-size:12.5px;color:var(--mut);font-weight:600;padding:10px 8px 10px 0;border-bottom:1px solid var(--ink)}
+td{padding:13px 8px 13px 0;border-bottom:1px solid var(--line);vertical-align:top}
 td:first-child{font-weight:600;white-space:nowrap}
 @media(max-width:900px){.stu{grid-template-columns:1fr}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-weight:400}.stack td:empty{display:none}}
 </style>
 <section id="students">
   <div class="wrap">
-    <h2>Research supervision</h2>
-    <p class="lead">Currently guiding six Ph.D. scholars at Bennett University and have guided seven M.Tech theses.</p>
-    <div class="stu">
-      <div><h3 style="margin-bottom:10px">Ph.D. scholars (ongoing)</h3>
-        <table class="stack"><thead><tr><th>Scholar</th><th>Thesis</th></tr></thead><tbody id="phd"></tbody></table></div>
-      <div><h3 style="margin-bottom:10px">M.Tech theses guided</h3>
-        <table class="stack"><thead><tr><th>Student</th><th>Thesis</th><th>Year</th></tr></thead><tbody id="mtech"></tbody></table></div>
+    <div class="sh rv"><div><span class="k">Mentorship</span><h2>Research supervision</h2></div><p>Six Ph.D. scholars in progress at Bennett University and seven M.Tech theses guided.</p></div>
+    <div class="stu rv">
+      <div><h3>Ph.D. scholars</h3><table class="stack"><thead><tr><th>Scholar</th><th>Thesis</th></tr></thead><tbody id="phd"></tbody></table></div>
+      <div><h3>M.Tech theses</h3><table class="stack"><thead><tr><th>Student</th><th>Thesis</th><th>Year</th></tr></thead><tbody id="mtech"></tbody></table></div>
     </div>
   </div>
 </section>
 
 <style>
-.aw{background:var(--navy);color:#fff}
-.aw .lead{color:#b9c1e0}
-.awg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-bottom:48px}
-.awg div{border-top:4px solid var(--yel);padding-top:16px}
-.awg div:nth-child(2){border-color:var(--teal)}.awg div:nth-child(3){border-color:var(--red)}.awg div:nth-child(4){border-color:var(--blue)}
-.awg b{display:block;font:800 22px/1.15 "Red Hat Display",sans-serif;margin-bottom:6px}
-.awg span{color:#b9c1e0;font-size:15px}
-.mem{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}
-.mem ul{margin:10px 0 0;padding-left:18px;color:#c9cfea;font-size:15px}
-.mem li{margin-bottom:6px}
-.mem a{color:var(--teal)}
+.hon{background:var(--tint)}
+.awg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-bottom:56px}
+.awg div{background:var(--card);border-radius:20px;padding:28px 24px;box-shadow:var(--sh);position:relative}
+.awg .yr{font:italic 600 18px "Cormorant Garamond",serif;color:var(--acc)}
+.awg b{display:block;font:700 24px/1.15 "Cormorant Garamond",serif;margin:6px 0 8px}
+.awg span.t{font-size:14px;color:var(--mut)}
+.awg svg{position:absolute;top:24px;right:22px;width:26px;height:26px;color:var(--acc);opacity:.6}
+.mem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px)}
+.mem ul{list-style:none;margin:12px 0 0;padding:0}
+.mem li{padding:9px 0;border-bottom:1px solid light-dark(#e8d6dc,#3a2a33);font-size:14.5px}
+.mem li span{color:var(--mut)}
+@media(max-width:1000px){.awg{grid-template-columns:repeat(2,minmax(0,1fr))}.mem{grid-template-columns:1fr}}
+@media(max-width:560px){.awg{grid-template-columns:1fr}}
 </style>
-<section id="awards" class="aw">
+<section id="awards" class="hon">
   <div class="wrap">
-    <h2>Awards and recognition</h2>
-    <p class="lead">Recognised for teaching and research excellence, with an active role in professional societies and peer review.</p>
-    <div class="awg">
-      <div><b>Best Teacher Award</b><span>Excellence in Teaching, Bennett University Academic Award, 2025</span></div>
-      <div><b>Dean's Research and Excellence Award</b><span>Bennett University, 2025, for outstanding contributions to research</span></div>
-      <div><b>Best Outstanding Faculty Award</b><span>Top Engineers Students and Faculty Awards, Puducherry, 2017; presented by Chief Minister Shri V. Narayanasamy</span></div>
-      <div><b>MHRD–AICTE Scholarship</b><span>Engineering, July 2012 – June 2014</span></div>
+    <div class="sh rv" style="border-color:light-dark(#e8d6dc,#3a2a33)"><div><span class="k">Recognition</span><h2>Honours and service</h2></div><p>Recognised for excellence in teaching and research, with active membership of leading professional societies.</p></div>
+    <div class="awg rv">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg><span class="yr">2025</span><b>Best Teacher Award</b><span class="t">For Excellence in Teaching, Bennett University Academic Award</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 22l5-3 5 3-1.5-9.5"/></svg><span class="yr">2025</span><b>Dean's Research and Excellence Award</b><span class="t">Bennett University, for outstanding contributions to research</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.6 5.6 6 .6-4.5 4.1 1.3 6L12 16.3 6.6 19.3l1.3-6L3.4 9.2l6-.6z"/></svg><span class="yr">2017</span><b>Best Outstanding Faculty Award</b><span class="t">Top Engineers Students and Faculty Awards, Puducherry; presented by Chief Minister Shri V. Narayanasamy</span></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg><span class="yr">2012 – 2014</span><b>MHRD–AICTE Scholarship</b><span class="t">Awarded for postgraduate study in Engineering</span></div>
     </div>
-    <div class="mem">
-      <div><h3>Professional memberships</h3><ul>
-        <li>Computer Society of India (CSI) — Life Member, I1502745</li>
-        <li>Indian Society for Technical Education (ISTE) — Life Member, LM 103596</li>
-        <li>Association for Computing Machinery (ACM) — Member, 9362354</li>
-        <li>IEEE — Member, 92731117</li>
-        <li>IRED — Associate Member, AM1010002936</li>
-        <li>IAENG — Life Member, 152329</li>
-        <li>IACSIT, SDIWC (USA), ISRD International Society — Life Member</li>
-        <li>European Alliance for Innovation (EAI) — Member</li></ul></div>
-      <div><h3>Reviewer and editorial service</h3><ul>
-        <li>Reviewer for journals from ACM, Wiley, Taylor &amp; Francis, Elsevier, Hindawi and others</li>
-        <li>Including ACM TOMM, Concurrency and Computation: Practice and Experience, The Imaging Science Journal, Computers &amp; Electrical Engineering, and Expert Systems with Applications</li>
-        <li>Editorial Board Member, Guest Editor and Reviewer for international journals in AI, computing, multimedia and emerging technologies</li></ul></div>
+    <div class="mem rv">
+      <div><h3>Memberships</h3><ul>
+        <li>IEEE <span>· Senior Member</span></li><li>ACM <span>· Member</span></li><li>Computer Society of India <span>· Life Member</span></li><li>ISTE <span>· Life Member</span></li><li>IAENG <span>· Life Member</span></li><li>IACSIT, SDIWC (USA), ISRD <span>· Life Member</span></li><li>IRED <span>· Associate Member</span></li><li>European Alliance for Innovation <span>· Member</span></li></ul></div>
+      <div><h3>Editorial and review</h3><ul>
+        <li>Reviewer for ACM, Wiley, Taylor &amp; Francis, Elsevier and Hindawi journals</li>
+        <li>ACM Transactions on Multimedia Computing, Communications, and Applications</li>
+        <li>Expert Systems with Applications; Computers &amp; Electrical Engineering</li>
+        <li>Concurrency and Computation; The Imaging Science Journal</li>
+        <li>Editorial Board Member and Guest Editor for international journals</li></ul></div>
       <div><h3>Research profiles</h3><ul>
-        <li>Google Scholar: 334 citations · h-index 9 · i10-index 8</li>
-        <li>ORCID: <a href="https://orcid.org/0000-0002-4801-1345">0000-0002-4801-1345</a></li>
-        <li>Scopus ID: <a href="https://www.scopus.com/authid/detail.uri?authorId=57191609793">57191609793</a></li>
-        <li>Web of Science Researcher ID: JCD-7173-2023</li>
-        <li>ResearcherID: D-8557-2017</li></ul></div>
+        <li>Google Scholar <span>· 334 citations, h-index 9, i10-index 8</span></li>
+        <li><a href="https://orcid.org/0000-0002-4801-1345">ORCID</a> <span>· 0000-0002-4801-1345</span></li>
+        <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57191609793">Scopus</a> <span>· 57191609793</span></li>
+        <li>Web of Science <span>· JCD-7173-2023</span></li>
+        <li>ResearcherID <span>· D-8557-2017</span></li></ul></div>
     </div>
   </div>
 </section>
 
 <style>
-.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
-.ctl{display:grid;gap:12px}
-.ctl a,.ctl div{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);text-decoration:none}
-.ctl svg{flex:none;width:26px;height:26px;color:var(--red)}
-.ctl small{display:block;color:var(--mut);font-size:13.5px}
-.ctl span{overflow-wrap:anywhere;font-weight:600}
-.ctl button{margin-left:auto;font:600 14px "Red Hat Text",sans-serif;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-@media(max-width:860px){.ct{grid-template-columns:1fr}}
-footer{background:var(--navy);color:#9aa3c8;padding:28px 0;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,80px);align-items:start}
+.ct h2{font-size:clamp(40px,5.4vw,64px);margin:4px 0 18px}
+.ct p{color:var(--mut);margin:0;max-width:46ch}
+.ctl{display:grid}
+.ctl>div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ctl>div:first-child{border-top:1px solid var(--line)}
+.ctl small{width:110px;font-size:13px;color:var(--mut)}
+.ctl a,.ctl span{font:700 21px "Cormorant Garamond",serif;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.ctl a:hover{color:var(--acc)}
+.ctl button{margin-left:auto;font:500 13px Inter,sans-serif;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mut);cursor:pointer}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-block:26px}
+footer b{font:700 18px "Cormorant Garamond",serif;color:var(--ink)}
+@media(max-width:820px){.ct{grid-template-columns:1fr}}
 </style>
 <section id="contact">
   <div class="wrap ct">
-    <div>
-      <h2>Let's work together</h2>
-      <p class="lead">Open to research collaborations, Ph.D. supervision enquiries, AI consulting, corporate training and expert talks on GenAI, LLMs, ML and NLP.</p>
-    </div>
-    <div class="ctl">
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:nitinashelke@gmail.com" style="all:unset;cursor:pointer"><small>Email</small><span>nitinashelke@gmail.com</span></a><button type="button" data-copy="nitinashelke@gmail.com">Copy</button></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+919028673536" style="all:unset;cursor:pointer"><small>Phone</small><span>+91 90286 73536</span></a><button type="button" data-copy="+919028673536">Copy</button></div>
-      <a href="https://www.linkedin.com/in/nitinarvindshelke"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg><div style="all:unset"><small>LinkedIn</small><span>linkedin.com/in/nitinarvindshelke</span></div></a>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span style="font-weight:400"><small>Office</small><b>Bennett University</b>, Greater Noida, Uttar Pradesh, India</span></div>
+    <div class="rv"><span class="sh" style="display:block;border:0;margin:0;padding:0"><span class="k">Contact</span></span><h2>Let's work together</h2><p>I welcome enquiries about AI and industry consulting, corporate training, invited talks and research collaboration.</p></div>
+    <div class="ctl rv">
+      <div><small>Work email</small><a href="mailto:nitin.shelke@bennett.edu.in">nitin.shelke@bennett.edu.in</a><button type="button" data-copy="nitin.shelke@bennett.edu.in">Copy</button></div>
+      <div><small>Personal email</small><a href="mailto:nitinashelke@gmail.com">nitinashelke@gmail.com</a><button type="button" data-copy="nitinashelke@gmail.com">Copy</button></div>
+      <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/nitinarvindshelke">nitinarvindshelke</a></div>
+      <div><small>Office</small><span>Bennett University, Greater Noida</span></div>
     </div>
   </div>
 </section>
-<footer><div class="wrap"><span>© 2026 Dr. Nitin Arvind Shelke</span><span>Associate Professor · Bennett University, Greater Noida</span></div></footer>
+<footer><div class="wrap"><b>Dr. Nitin Arvind Shelke</b><span>© 2026 · Associate Professor, Bennett University, Greater Noida</span></div></footer>
 
 <script>
+
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 
-/* hero network */
-const layers=[4,6,6,3],W=560,H=380,xs=[70,220,370,500],ns=[];
-layers.forEach((n,i)=>{for(let j=0;j<n;j++)ns.push({l:i,x:xs[i],y:70+(j+0.5)*(H-110)/n})});
-const cols=['#4fc1c6','#3b4fd8','#f7e463','#e8452c'];
-let e='';
-ns.forEach(a=>ns.forEach(b=>{if(b.l===a.l+1){const k=(a.y*7+b.y*3)%5;e+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="${k<1?'#4fc1c6':'#7f8bd8'}" stroke-opacity="${k<1?.8:.22}"${k<1?' class="pulse" style="animation-delay:'+(a.y%3)+'s"':''}/>`}}));
-$('edges').innerHTML=e;
-$('nodes').innerHTML=ns.map(n=>`<circle cx="${n.x}" cy="${n.y}" r="${n.l===1||n.l===2?11:13}" fill="#0b1433" stroke="${cols[n.l]}" stroke-width="3"/><circle cx="${n.x}" cy="${n.y}" r="4.5" fill="${cols[n.l]}"/>`).join('');
-
 /* experience */
 const xp=[
-['Associate Professor','Bennett University (Times of India Group), Greater Noida','Jul 2025 – Present','Teaching and research'],
-['Assistant Professor','Bennett University (Times of India Group), Greater Noida','Oct 2021 – Jun 2025','Teaching and research'],
+['Associate Professor','Bennett University (The Times Group), Greater Noida','Jul 2025 – Present','Teaching and research'],
+['Assistant Professor','Bennett University (The Times Group), Greater Noida','Oct 2021 – Jun 2025','Teaching and research'],
 ['Trainer (Data Analytics)','Business Analytics and Data Science Dept., LMTSM, Thapar University, Dera Bassi Campus','Jan 2021 – Sep 2021','Teaching'],
 ['Teaching Associate','Thapar Institute of Engineering & Technology, Patiala','Sep 2017 – Dec 2020','Research (Ph.D.)'],
 ['Assistant Professor','GHRCEM Amravati (now G H Raisoni University)','Jun 2014 – Sep 2017','Teaching'],
@@ -483,7 +493,7 @@ non:[
 ['S. S. Anthony, N. A. Shelke','Threshold-Based Filtering System for Online Social Networks','IJSR, Vol. 4, No. 10',2015],
 ['R. Kalbende, N. A. Shelke','Optimized Thunderstorm and Lightning Detection System','IJSR, Vol. 6, No. 5',2017],
 ['R. Kalbende, N. A. Shelke','A Novel Approach for Thunderstorm and Lightning Detection System','IJSR, Vol. 6, No. 7',2017]]};
-const cats=[['all','All'],['sci','SCI / SCIE journals','#e8452c'],['scopus','Scopus journals','#f7e463'],['conf','Conferences','#3b4fd8'],['non','Other journals','#4fc1c6']];
+const cats=[['all','All'],['sci','SCI / SCIE journals','#8b1e3f'],['scopus','Scopus journals','#c0577a'],['conf','Conferences','#d99aae'],['non','Other journals','#a39aa8']];
 const all=[];cats.slice(1).forEach(c=>P[c[0]].forEach(p=>all.push({c:c[0],a:p[0],t:p[1],v:p[2],y:p[3],n:p[4]||''})));
 all.sort((x,y)=>y.y-x.y);
 const tot=all.length;
@@ -546,6 +556,17 @@ $('mtech').innerHTML=mt.map(r=>`<tr><td data-l="Student">${esc(r[0])}</td><td da
 
 /* copy buttons */
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select text'}setTimeout(()=>b.textContent='Copy',1800)}));
+
+const nav=$('nav');const onS=()=>nav.classList.toggle('s',scrollY>10);addEventListener('scroll',onS,{passive:true});onS();
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const count=el=>{const n=+el.dataset.n,s=el.dataset.s||'';if(rm){el.textContent=n+s;return}const t0=performance.now();const f=t=>{const p=Math.min((t-t0)/1600,1);el.textContent=Math.round(n*(1-(1-p)**3))+s;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const rvs=[...document.querySelectorAll('.rv')],nums=[...document.querySelectorAll('[data-n]')];
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.06});
+  rvs.forEach(r=>io.observe(r));
+  const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){count(e.target);io2.unobserve(e.target)}}),{threshold:.5});
+  nums.forEach(n=>io2.observe(n));
+}else rvs.forEach(r=>r.classList.add('in'));
 }
 </script>
 </body>
