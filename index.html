@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Nitin Arvind Shelke</title>
+<meta name="claude:search" content="A personal academic and professional portfolio website for an AI researcher and professor. Visitors read the biography, experience timeline, industry projects, searchable publication list, patents, invited talks, student supervision, awards and contact details. Deep navy hero with a glowing neural-network illustration, bold display type and teal, yellow and red accents. Also called a faculty homepage, CV website or researcher profile.">
+<meta name="description" content="Dr. Nitin Arvind Shelke — Associate Professor at Bennett University, AI researcher, Chief AI Strategist and corporate trainer in GenAI, LLMs, Machine Learning, Deep Learning and NLP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#0b1433;--blue:#3b4fd8;--teal:#4fc1c6;--yel:#f7e463;--red:#e8452c;--bg:light-dark(#f5f6fb,#0b1433);--bg2:light-dark(#ffffff,#111c45);--ink:light-dark(#0e1530,#e9ecf8);--mut:light-dark(#4c5675,#a9b1d0);--line:light-dark(#dde1ee,#25306a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;margin-bottom:8px}
+h3{font-size:19px;font-weight:700}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,8vw,96px) 0;scroll-margin-top:60px}
+.lead{color:var(--mut);max-width:68ch;margin:0 0 32px}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px;scroll-behavior:smooth}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:#0b1433ee;backdrop-filter:blur(8px);color:#fff;border-bottom:1px solid #ffffff1a}
+nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav .brand{font:800 18px "Red Hat Display",sans-serif;text-decoration:none;white-space:nowrap}
+nav .brand b{color:var(--teal)}
+nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav .links a{flex:none;text-decoration:none;font-size:14.5px;padding:10px 12px;border-radius:8px;color:#cdd3ee}
+nav .links a:hover{background:#ffffff14;color:#fff}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Nitin <b>Shelke</b></a>
+    <div class="links">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#talks">Talks</a><a href="#students">Students</a><a href="#awards">Awards</a><a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:clamp(40px,6vw,72px) 0 0;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero .tag{display:inline-block;background:#ffffff14;border:1px solid #ffffff26;border-radius:99px;padding:6px 14px;font-size:14px;color:#cfe;margin-bottom:20px}
+.hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;letter-spacing:-.01em}
+.hero .role{font:700 clamp(19px,2.2vw,24px) "Red Hat Display",sans-serif;color:var(--yel);margin:14px 0 10px}
+.hero p{color:#c3cae6;max-width:56ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:10px;font-weight:600;text-decoration:none;background:var(--red);color:#fff}
+.btn.alt{background:transparent;border:1.5px solid #ffffff55}
+.btn:hover{filter:brightness(1.1)}
+.art svg{width:100%;height:auto;display:block}
+.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:clamp(36px,5vw,56px);border-top:1px solid #ffffff22}
+.stats div{padding:22px 14px 26px;border-right:1px solid #ffffff1a}
+.stats div:last-child{border:0}
+.stats b{display:block;font:800 clamp(28px,3.6vw,42px)/1 "Red Hat Display",sans-serif}
+.stats span{font-size:14px;color:#aeb6d8}
+.stats div:nth-child(1) b{color:var(--teal)}.stats div:nth-child(2) b{color:var(--yel)}.stats div:nth-child(3) b{color:var(--red)}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.art{order:-1;max-width:520px}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats div:nth-child(3){border-right:0}.stats div{border-bottom:1px solid #ffffff1a}}
+</style>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="tag">Associate Professor · Bennett University (Times of India Group)</span>
+        <h1>Dr. Nitin Arvind Shelke</h1>
+        <div class="role">AI Researcher · Chief AI Strategist · Corporate Trainer</div>
+        <p>Over 14 years across teaching, corporate training, industry and research. I work on Agentic AI, Generative AI, LLMs, Machine Learning, Deep Learning and NLP, and build AI systems for manufacturing, healthcare and multimedia security.</p>
+        <div class="btns">
+          <a class="btn" href="#contact">Get in touch</a>
+          <a class="btn alt" href="#publications">View publications</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 560 420">
+          <defs>
+            <radialGradient id="g" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3b4fd8" stop-opacity=".55"/><stop offset="1" stop-color="#3b4fd8" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="290" cy="210" r="210" fill="url(#g)"/>
+          <g id="edges" stroke-width="1.2" fill="none"></g>
+          <g id="nodes"></g>
+          <g font-family="Red Hat Text,sans-serif" font-size="13" fill="#c3cae6">
+            <text x="40" y="402">input</text><text x="250" y="402">hidden layers</text><text x="470" y="402">output</text>
+          </g>
+          <g font-family="Red Hat Display,sans-serif" font-weight="700" font-size="14">
+            <rect x="388" y="26" width="132" height="32" rx="16" fill="#e8452c"/><text x="454" y="47" fill="#fff" text-anchor="middle">GenAI · LLMs</text>
+            <rect x="20" y="20" width="118" height="32" rx="16" fill="#f7e463"/><text x="79" y="41" fill="#0b1433" text-anchor="middle">Deep Learning</text>
+            <rect x="200" y="350" width="80" height="30" rx="15" fill="#4fc1c6"/><text x="240" y="370" fill="#0b1433" text-anchor="middle">NLP</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="stats">
+      <div><b>14+</b><span>years of experience</span></div>
+      <div><b>71</b><span>research publications</span></div>
+      <div><b>334</b><span>Google Scholar citations</span></div>
+      <div><b>10</b><span>patents granted, published or filed</span></div>
+      <div><b>9</b><span>h-index</span></div>
+      <div><b>29</b><span>invited talks and workshops</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 26px}
+.chips span{background:var(--bg2);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14.5px}
+.chips.hot span{background:var(--blue);border-color:var(--blue);color:#fff}
+.edu{display:grid;gap:14px}
+.edu div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px}
+.edu .yr{grid-row:span 3;font:800 26px/1 "Red Hat Display",sans-serif;color:var(--red)}
+.edu small{color:var(--mut);font-size:14px}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+</style>
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p class="lead">I am an education professional with a BE, M.Tech and Ph.D. in Computer Science and Engineering. Alongside my academic role at Bennett University, I consult for industry on AI automation and train corporate teams in data science, machine learning and generative AI. I enjoy turning research ideas into working systems and helping students and professionals build real skills in Python and AI.</p>
+      <h3>Research areas</h3>
+      <div class="chips hot"><span>Agentic AI</span><span>Generative AI</span><span>Large Language Models</span><span>Machine Learning</span><span>Deep Learning</span><span>NLP</span><span>Data Science</span><span>Computer Vision</span><span>Multimedia Security</span></div>
+      <h3>Languages and libraries</h3>
+      <div class="chips"><span>Python</span><span>NLTK</span><span>NumPy</span><span>Pandas</span><span>Scikit-learn</span><span>Matplotlib</span><span>Seaborn</span><span>Keras</span><span>TensorFlow</span><span>FastAPI</span><span>RAG</span><span>C</span><span>MySQL</span><span>MongoDB</span><span>LaTeX</span></div>
+      <h3>Highlights</h3>
+      <div class="chips"><span>GATE qualified 2012–14 (93.47 percentile)</span><span>GATE qualified 2014–16 (92.63 percentile)</span><span>6 Ph.D. scholars guiding</span><span>7 M.Tech scholars guided</span></div>
+    </div>
+    <div>
+      <h3 style="margin-bottom:14px">Education</h3>
+      <div class="edu">
+        <div><span class="yr">2021</span><b>Ph.D., Computer Science and Engineering</b><span>Thapar Institute of Engineering &amp; Technology, Patiala, Punjab</span><small>CGPA 8.00 (coursework)</small></div>
+        <div><span class="yr">2014</span><b>M.Tech, Computer Science and Engineering</b><span>Government College of Engineering (Autonomous), Amravati</span><small>CGPA 8.48 / 84.80%</small></div>
+        <div><span class="yr">2011</span><b>BE, Computer Science and Engineering</b><span>SGBAU Amravati, Maharashtra</span><small>72.88% (degree) · 73.50% (aggregate)</small></div>
+        <div><span class="yr">2007</span><b>HSC / 12th</b><span>Shivaji Education, Amravati, Maharashtra</span><small>87.66% (PCM)</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.band{background:var(--bg2);border-block:1px solid var(--line)}
+.tl{display:grid;gap:0;border-left:3px solid var(--line);margin-left:8px}
+.tl div{position:relative;padding:0 0 28px 28px}
+.tl div::before{content:"";position:absolute;left:-10px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--bg2);border:3px solid var(--teal)}
+.tl div:first-child::before{background:var(--red);border-color:var(--red)}
+.tl .when{font-size:14px;color:var(--mut)}
+.tl p{margin:2px 0 0;color:var(--mut)}
+.xp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.trainer{display:grid;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.trainer li{padding:12px 16px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font-size:15.5px}
+.trainer li b{display:block;font-size:13.5px;color:var(--red);font-weight:600}
+@media(max-width:860px){.xp{grid-template-columns:1fr}}
+</style>
+<section id="experience" class="band">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <p class="lead">Full-time academic and research roles since 2012, alongside freelance corporate training for organisations in India and the USA.</p>
+    <div class="xp">
+      <div class="tl" id="tl"></div>
+      <div>
+        <h3>Corporate training and freelance</h3>
+        <ul class="trainer" id="trainer"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.card .org{font-size:14px;font-weight:600;color:var(--blue)}
+:root[data-theme=dark] .card .org{color:var(--teal)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card .org{color:var(--teal)}}
+.card p{margin:0;color:var(--mut);font-size:15.5px}
+.card .tools{margin-top:auto;padding-top:10px;font-size:13.5px;color:var(--mut)}
+.card .mod{font-size:14px}
+</style>
+<section id="projects">
+  <div class="wrap">
+    <h2>Industry and research projects</h2>
+    <p class="lead">AI automation for manufacturing, plant-floor GenAI assistants and forensic video analysis.</p>
+    <div class="cards" id="proj"></div>
+  </div>
+</section>
+
+<style>
+.pubhead{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:600 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+:root[data-theme=dark] .tabs button[aria-pressed=true]{background:var(--teal);color:var(--navy);border-color:var(--teal)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tabs button[aria-pressed=true]{background:var(--teal);color:var(--navy);border-color:var(--teal)}}
+.tabs small{opacity:.7;margin-left:4px}
+#q{flex:1 1 220px;font:16px "Red Hat Text",sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.pubs{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.pubs li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:16px 18px;background:var(--bg);border:1px solid var(--line);border-radius:12px}
+.pubs .y{font:800 17px "Red Hat Display",sans-serif;color:var(--red)}
+.pubs .t{font-weight:600}
+.pubs .a{font-size:14.5px;color:var(--mut)}
+.pubs .v{font-size:14.5px}
+.pubs .if{display:inline-block;font-size:12.5px;font-weight:600;background:var(--yel);color:var(--navy);border-radius:6px;padding:1px 8px;margin-left:6px}
+.pubs mark{background:none;color:inherit;font-weight:700}
+#none{color:var(--mut);display:none}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;margin:4px 0 8px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mut);margin-bottom:26px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+</style>
+<section id="publications" class="band">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <p class="lead">71 papers in SCI/SCIE and Scopus journals and international conferences, from video forgery detection to medical imaging, sentiment analysis and LLM-era multimodal systems.</p>
+    <div class="bar" id="bar"></div>
+    <div class="legend" id="legend"></div>
+    <div class="pubhead">
+      <div class="tabs" id="tabs" role="group" aria-label="Filter publications"></div>
+      <input id="q" type="search" placeholder="Search titles, authors, venues…" aria-label="Search publications">
+    </div>
+    <ul class="pubs" id="pubs"></ul>
+    <p id="none">No publications match that search.</p>
+  </div>
+</section>
+
+<style>
+.pat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.pat .card b.big{font:800 40px/1 "Red Hat Display",sans-serif}
+.pat ul{margin:4px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
+.pat li{margin-bottom:8px}
+.pat li b{color:var(--ink);font-weight:600}
+</style>
+<section id="patents">
+  <div class="wrap">
+    <h2>Patents</h2>
+    <p class="lead">Two granted patents (India and Australia), three published and five filed Indian applications.</p>
+    <div class="pat">
+      <div class="card"><b class="big" style="color:var(--red)">2</b><h3>Granted</h3><ul>
+        <li><b>Low Power Adaptive Filter Architecture for ECG Signal</b><br>Indian Patent · Application No. 201821017541 A · Published 1 June 2018 · Granted 23 July 2024</li>
+        <li><b>A System for Controlling Traffic Based on Artificial Intelligence and Machine Learning</b><br>Australian Patent No. AU 2021102346 · Granted 2 June 2021</li></ul></div>
+      <div class="card"><b class="big" style="color:var(--blue)">3</b><h3>Published (India)</h3><ul>
+        <li><b>Digital Video Security Using Optimized and Hybrid-Based Novel Watermarking System</b><br>201621036611 A · 18 November 2016</li>
+        <li><b>Adaptive Algorithms for Deep Fake Detection in Multimedia</b><br>202411020569 · 16 August 2024</li>
+        <li><b>AI-Driven Predictive Analytics for Smart Grid Optimization and Load Balancing</b><br>202541018635 · 14 March 2025</li></ul></div>
+      <div class="card"><b class="big" style="color:var(--teal)">5</b><h3>Filed (India)</h3><ul>
+        <li><b>Efficient Data Streaming Techniques for Online Gaming</b> · 202411012641</li>
+        <li><b>Behavioral Biometrics for Cheater Detection in Online Gaming</b> · 20241101264</li>
+        <li><b>System for Creating Virtual Reality Corporate Training Programs</b> · 202411022585</li>
+        <li><b>Affective Computing for Player Emotion Recognition in Online Gaming</b> · 202411022572</li>
+        <li><b>Method for Generating Augmented Reality Job Training Simulations</b> · 202411023075</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.talks{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}
+.talks li{padding:16px 18px;border-radius:12px;background:var(--bg);border:1px solid var(--line);display:grid;gap:4px}
+.talks .d{font-size:13.5px;font-weight:600;color:var(--red)}
+.talks .h{font-weight:600}
+.talks .o{font-size:14.5px;color:var(--mut)}
+#more{margin-top:20px;font:600 15px "Red Hat Text",sans-serif;min-height:44px;padding:0 20px;border-radius:10px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+</style>
+<section id="talks" class="band">
+  <div class="wrap">
+    <h2>Invited talks and workshops</h2>
+    <p class="lead">Expert sessions for faculty development programmes, IITs and NITs, MeitY and AICTE initiatives, Analytics Vidhya and corporate teams such as Samsung Display.</p>
+    <ul class="talks" id="talklist"></ul>
+    <button id="more" type="button">Show all 29 sessions</button>
+  </div>
+</section>
+
+<style>
+.stu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13.5px;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--line)}
+td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+@media(max-width:900px){.stu{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font-weight:400}.stack td:empty{display:none}}
+</style>
+<section id="students">
+  <div class="wrap">
+    <h2>Research supervision</h2>
+    <p class="lead">Currently guiding six Ph.D. scholars at Bennett University and have guided seven M.Tech theses.</p>
+    <div class="stu">
+      <div><h3 style="margin-bottom:10px">Ph.D. scholars (ongoing)</h3>
+        <table class="stack"><thead><tr><th>Scholar</th><th>Thesis</th></tr></thead><tbody id="phd"></tbody></table></div>
+      <div><h3 style="margin-bottom:10px">M.Tech theses guided</h3>
+        <table class="stack"><thead><tr><th>Student</th><th>Thesis</th><th>Year</th></tr></thead><tbody id="mtech"></tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.aw{background:var(--navy);color:#fff}
+.aw .lead{color:#b9c1e0}
+.awg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-bottom:48px}
+.awg div{border-top:4px solid var(--yel);padding-top:16px}
+.awg div:nth-child(2){border-color:var(--teal)}.awg div:nth-child(3){border-color:var(--red)}.awg div:nth-child(4){border-color:var(--blue)}
+.awg b{display:block;font:800 22px/1.15 "Red Hat Display",sans-serif;margin-bottom:6px}
+.awg span{color:#b9c1e0;font-size:15px}
+.mem{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px}
+.mem ul{margin:10px 0 0;padding-left:18px;color:#c9cfea;font-size:15px}
+.mem li{margin-bottom:6px}
+.mem a{color:var(--teal)}
+</style>
+<section id="awards" class="aw">
+  <div class="wrap">
+    <h2>Awards and recognition</h2>
+    <p class="lead">Recognised for teaching and research excellence, with an active role in professional societies and peer review.</p>
+    <div class="awg">
+      <div><b>Best Teacher Award</b><span>Excellence in Teaching, Bennett University Academic Award, 2025</span></div>
+      <div><b>Dean's Research and Excellence Award</b><span>Bennett University, 2025, for outstanding contributions to research</span></div>
+      <div><b>Best Outstanding Faculty Award</b><span>Top Engineers Students and Faculty Awards, Puducherry, 2017; presented by Chief Minister Shri V. Narayanasamy</span></div>
+      <div><b>MHRD–AICTE Scholarship</b><span>Engineering, July 2012 – June 2014</span></div>
+    </div>
+    <div class="mem">
+      <div><h3>Professional memberships</h3><ul>
+        <li>Computer Society of India (CSI) — Life Member, I1502745</li>
+        <li>Indian Society for Technical Education (ISTE) — Life Member, LM 103596</li>
+        <li>Association for Computing Machinery (ACM) — Member, 9362354</li>
+        <li>IEEE — Member, 92731117</li>
+        <li>IRED — Associate Member, AM1010002936</li>
+        <li>IAENG — Life Member, 152329</li>
+        <li>IACSIT, SDIWC (USA), ISRD International Society — Life Member</li>
+        <li>European Alliance for Innovation (EAI) — Member</li></ul></div>
+      <div><h3>Reviewer and editorial service</h3><ul>
+        <li>Reviewer for journals from ACM, Wiley, Taylor &amp; Francis, Elsevier, Hindawi and others</li>
+        <li>Including ACM TOMM, Concurrency and Computation: Practice and Experience, The Imaging Science Journal, Computers &amp; Electrical Engineering, and Expert Systems with Applications</li>
+        <li>Editorial Board Member, Guest Editor and Reviewer for international journals in AI, computing, multimedia and emerging technologies</li></ul></div>
+      <div><h3>Research profiles</h3><ul>
+        <li>Google Scholar: 334 citations · h-index 9 · i10-index 8</li>
+        <li>ORCID: <a href="https://orcid.org/0000-0002-4801-1345">0000-0002-4801-1345</a></li>
+        <li>Scopus ID: <a href="https://www.scopus.com/authid/detail.uri?authorId=57191609793">57191609793</a></li>
+        <li>Web of Science Researcher ID: JCD-7173-2023</li>
+        <li>ResearcherID: D-8557-2017</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.ctl{display:grid;gap:12px}
+.ctl a,.ctl div{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);text-decoration:none}
+.ctl svg{flex:none;width:26px;height:26px;color:var(--red)}
+.ctl small{display:block;color:var(--mut);font-size:13.5px}
+.ctl span{overflow-wrap:anywhere;font-weight:600}
+.ctl button{margin-left:auto;font:600 14px "Red Hat Text",sans-serif;min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+@media(max-width:860px){.ct{grid-template-columns:1fr}}
+footer{background:var(--navy);color:#9aa3c8;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section id="contact">
+  <div class="wrap ct">
+    <div>
+      <h2>Let's work together</h2>
+      <p class="lead">Open to research collaborations, Ph.D. supervision enquiries, AI consulting, corporate training and expert talks on GenAI, LLMs, ML and NLP.</p>
+    </div>
+    <div class="ctl">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:nitinashelke@gmail.com" style="all:unset;cursor:pointer"><small>Email</small><span>nitinashelke@gmail.com</span></a><button type="button" data-copy="nitinashelke@gmail.com">Copy</button></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+919028673536" style="all:unset;cursor:pointer"><small>Phone</small><span>+91 90286 73536</span></a><button type="button" data-copy="+919028673536">Copy</button></div>
+      <a href="https://www.linkedin.com/in/nitinarvindshelke"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg><div style="all:unset"><small>LinkedIn</small><span>linkedin.com/in/nitinarvindshelke</span></div></a>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span style="font-weight:400"><small>Office</small><b>Bennett University</b>, Greater Noida, Uttar Pradesh, India</span></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Dr. Nitin Arvind Shelke</span><span>Associate Professor · Bennett University, Greater Noida</span></div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+/* hero network */
+const layers=[4,6,6,3],W=560,H=380,xs=[70,220,370,500],ns=[];
+layers.forEach((n,i)=>{for(let j=0;j<n;j++)ns.push({l:i,x:xs[i],y:70+(j+0.5)*(H-110)/n})});
+const cols=['#4fc1c6','#3b4fd8','#f7e463','#e8452c'];
+let e='';
+ns.forEach(a=>ns.forEach(b=>{if(b.l===a.l+1){const k=(a.y*7+b.y*3)%5;e+=`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="${k<1?'#4fc1c6':'#7f8bd8'}" stroke-opacity="${k<1?.8:.22}"${k<1?' class="pulse" style="animation-delay:'+(a.y%3)+'s"':''}/>`}}));
+$('edges').innerHTML=e;
+$('nodes').innerHTML=ns.map(n=>`<circle cx="${n.x}" cy="${n.y}" r="${n.l===1||n.l===2?11:13}" fill="#0b1433" stroke="${cols[n.l]}" stroke-width="3"/><circle cx="${n.x}" cy="${n.y}" r="4.5" fill="${cols[n.l]}"/>`).join('');
+
+/* experience */
+const xp=[
+['Associate Professor','Bennett University (Times of India Group), Greater Noida','Jul 2025 – Present','Teaching and research'],
+['Assistant Professor','Bennett University (Times of India Group), Greater Noida','Oct 2021 – Jun 2025','Teaching and research'],
+['Trainer (Data Analytics)','Business Analytics and Data Science Dept., LMTSM, Thapar University, Dera Bassi Campus','Jan 2021 – Sep 2021','Teaching'],
+['Teaching Associate','Thapar Institute of Engineering & Technology, Patiala','Sep 2017 – Dec 2020','Research (Ph.D.)'],
+['Assistant Professor','GHRCEM Amravati (now G H Raisoni University)','Jun 2014 – Sep 2017','Teaching'],
+['Teaching Assistant and M.Tech Scholar','Government College of Engineering, Amravati','Aug 2012 – Jun 2014','Research and teaching']];
+$('tl').innerHTML=xp.map(r=>`<div><span class="when">${r[2]} · ${r[3]}</span><h3>${esc(r[0])}</h3><p>${esc(r[1])}</p></div>`).join('');
+const tr=[['Corporate Trainer','Learntek Corporate Training Academy, Ann Arbor, USA'],['Thesis Supervisor','UpGrad'],['Corporate Trainer','Samsung Display, Noida'],['Corporate Trainer','Cograd'],['Corporate Trainer','Analytics Vidhya'],['Corporate Trainer','OdinSchool, Hyderabad'],['Trainer','LMTSM, Thapar University, Dera Bassi Campus'],['Trainer','Seth Jai Parkash Mukand Lal Institute of Engineering and Technology, Yamuna Nagar'],['Trainer','Baddi University (Executive MBA), Solan, H.P.']];
+$('trainer').innerHTML=tr.map(r=>`<li><b>${r[0]}</b>${esc(r[1])}</li>`).join('');
+
+/* projects */
+const pj=[
+['Chief AI Strategist · Apexire','AI Automation for Manufacturing Plant Floor','Module: Predictive Maintenance','AI-driven machine-failure prediction and analytics from industrial sensor data, with failure probability scoring, dashboards, batch processing and an AI chatbot.','GenAI, LLMs, Python, FastAPI, Scikit-learn, TensorFlow, Pandas, NumPy'],
+['Consultant Data Scientist · Virtual Select','Pocket Watch','Module: Manufacturing plant-floor chatbot','A GenAI chatbot built on historical manufacturing data that answers plant-floor questions.','GenAI, LLMs, RAG, Transformer models'],
+['Consultant Data Scientist · Trumble Inc.','REVEAL – AI Automation in Manufacturing','Module: Predictive modelling','ML and deep learning models that forecast station failures in manufacturing environments.','Python, Scikit-learn, Pandas, TensorFlow, ML, DL'],
+['Ph.D. research · Thapar Institute','Multiple Forgery Detection and Localization in Digital Video','Area: AI and multimedia security','Four machine-learning-based passive techniques for detecting and localising multiple forgeries in digital video.','Python, Scikit-learn, Pandas, TensorFlow, ML, DL']];
+$('proj').innerHTML=pj.map(p=>`<div class="card"><span class="org">${esc(p[0])}</span><h3>${esc(p[1])}</h3><span class="mod">${esc(p[2])}</span><p>${esc(p[3])}</p><span class="tools">${esc(p[4])}</span></div>`).join('');
+
+/* publications: [authors, title, venue, year, note] */
+const P={
+sci:[
+['R. Agrawal, K. N. Tripathi, R. K. Singh, N. A. Shelke, U. Gupta','A Secure Image Authentication Technique Based on Sparse Approximation and Quantum Mechanism','Digital Signal Processing, Vol. 147',2024,'IF 2.9'],
+['N. A. Shelke, S. S. Kasana','Multiple Forgery Detection in Digital Video with VGG-16-Based Deep Neural Network and KPCA','Multimedia Tools and Applications, Springer',2023,'IF 3.6'],
+['N. A. Shelke, S. S. Kasana','Multiple Forgery Detection and Localization Technique for Digital Video Using PCT and NBAP','Multimedia Tools and Applications, Springer',2021,'IF 3.6'],
+['N. A. Shelke, S. S. Kasana','A Comprehensive Survey on Passive Techniques for Digital Video Forgery Detection','Multimedia Tools and Applications, Springer',2020,'IF 3.6'],
+['N. A. Shelke, S. S. Kasana','Multiple Forgeries Identification in Digital Video Based on Correlation Consistency Between Entropy-Coded Frames','Multimedia Systems, Springer',2021,'IF 3.9'],
+['S. Zator, J. Osuchowski, S. S. Kasana, N. A. Shelke, M. Tomaszewski','Energy Generation in a Multi-Sided Photovoltaic System: Analysis of the Prediction Effectiveness','Renewable Energy',2025,'IF 9.0'],
+['A. Burange, V. M. Deshmukh, Y. A. Thakare, N. A. Shelke','Safeguarding the Internet of Things: Elevating IoT Routing Security Through Trust Management Excellence','Computer Standards & Interfaces, Elsevier (accepted)',2025,'IF 5.0'],
+['S. Ahuja, N. A. Shelke, P. Kumar','A Deep Learning Framework Using CNN and Stacked Bi-GRU for COVID-19 Predictions in India','Signal, Image and Video Processing, Springer',2021,'IF 2.3'],
+['R. Agrawal, N. P. Singh, N. A. Shelke, K. N. Tripathi, R. K. Singh','CbcErDL: Classification of Breast Cancer from Mammograms Using Enhanced Image Reduction and Deep Learning Framework','Multimedia Tools and Applications',2024,'IF 3.0'],
+['S. K. Baberwal, N. A. Shelke, K. Anwar','Systematic Review of Recent Advances in Multimodal Sentiment Analysis','Discover Computing, Vol. 28, Art. 270',2025,'IF 1.9']],
+scopus:[
+['M. A. Shafee, N. A. Shelke, R. Agrawal, C. K. Choubey','Crime Prediction Before, During and After COVID-19 Using Machine Learning and RNN-LSTM Models','Discover Artificial Intelligence, Vol. 6, Art. 875',2026,''],
+['S. Singh, S. Badotra, N. A. Shelke','Applying Machine Learning Techniques for Comparative Analysis of Various Diseases','International Journal of Performability Engineering, Vol. 20, No. 6',2024,''],
+['S. Sharma, N. A. Shelke','UCD_Net: Dilated Convolution-Enhanced Upsampling Fusion for Advanced Lung Disease Classification','Multimedia Tools and Applications',2025,'IF 3.0'],
+['N. A. Ardak, N. A. Shelke','Secure Image Transmission with Secret Fragment Visible Mosaic Images','IJRITCC, Vol. 3, No. 6',2015,'']],
+conf:[
+['N. A. Shelke, P. N. Chatur','Optimized and Hybrid-Based Watermarking System for Digital Video Security','IEEE WiSPNET',2016],
+['N. A. Shelke, P. N. Chatur, S. J. Honade','Optimized and Efficient Data Hiding System','IEEE WiSPNET',2017],
+['S. J. Honade, P. V. Ingole, S. V. Dudul, N. A. Shelke','Performance Analysis of Various LMS Adaptive Filtering Algorithms','IEEE WiSPNET, Chennai',2017],
+['N. A. Shelke, S. S. Kasana','Image Forgery Type and Identification: A Survey','EECCMC',2018],
+['N. A. Shelke, S. Rao, A. K. Verma, S. S. Kasana','Autism Spectrum Disorder Detection Using AI and IoT','IC3 2022 (Contemporary Computing)',2022],
+['S. Rao, N. A. Shelke, A. Goel, H. Bansal','Deepfake Creation and Detection Using Ensemble Deep Learning Models','IC3 2022 (Contemporary Computing)',2022],
+['A. Banerjee, N. A. Shelke, N. P. Singh, T. Bhowmik, B. Roy, A. Biswas','Design of Cost-Effective WSN by Minimizing Energy Consumption Using Hybrid Algorithm','Advances in Data Science and Computing Technologies, Springer',2022],
+['N. A. Shelke, S. Ahuja, A. Banerjee, N. P. Singh, S. S. Kasana, S. Kukreja','AI-Enabled IoT-Based Multimodal Authentication System for Securing Hardware and Software Clients','IEEE COM-IT-CON',2022],
+['S. Singh, S. Badotra, N. A. Shelke','IoMT-Based Smart Healthcare System Using Machine Learning','HIS 2023',2023],
+['J. Singh, M. Dharani, N. A. Shelke, M. Sajid, A. T. R. Alsahlanee, K. Upreti','Comprehensive Comparative Analysis of Breast Cancer Forecasting Using Machine Learning Algorithms and Feature Selection Methods','ISDA, Springer',2023],
+['J. Singh, N. A. Shelke, D. S. Hasan, M. Sajid, A. T. R. Alsahlanee, K. Upreti','Enhanced Learning in IoT-Based Intelligent Plant Irrigation System for Optimal Growth and Water Management','ISDA, Springer',2023],
+['J. Singh, N. P. Singh, D. S. Hasan, N. A. Shelke, A. Namdev, N. Girdhar','An Integrated Machine Learning and IoT-Based Approach for Enhanced Healthcare Efficiency and Personalized Treatment','ISDA, Springer',2023],
+['J. Singh, N. P. Singh, B. Vinothkumar, N. A. Shelke, D. Sharma, A. T. R. Alsahlanee','Deep Learning Model for Predicting Rice Plant Disease Identification and Classification for Improving the Yield','ISDA, Springer',2023],
+['D. Indoria, P. B. N. Kiran, A. Kumar, M. Goel, N. A. Shelke, J. Singh','Artificial Intelligence and Machine Learning in Human Resource Management and Market Research','IEEE ICCCIS, Greater Noida',2023],
+['A. Tyagi, R. Khandelwal, N. A. Shelke, J. Singh, D. Rajpal, I. R. Gaware','Comparative Analysis of Various Transfer Learning Approaches in Deep CNNs for Image Classification','RTIP2R, Springer',2023],
+['A. Tyagi, H. Aditya, N. A. Shelke, R. Khandelwal, J. Singh, Y. Jadeja, A. V. Turukmane','Various Active Learning Strategies Analysis in Image Labeling','RTIP2R, Springer',2023],
+['D. Garg, N. A. Shelke, G. Kitukale, N. Mehlawat','Leveraging Financial Data and Risk Management in Banking Sector Using Machine Learning','IEEE I2CT',2024],
+['G. Kitukale, N. A. Shelke, R. Agrawal, N. P. Singh, S. Quamara','Predicting Knee Osteoarthritis Using Deep Neural Network','IEEE I2CT',2024],
+['S. Quamara, N. A. Shelke, G. Kitukale','Adoption of Blockchain in Banking Industry: Challenges and Perspectives','Cognitive Computing and Cyber Physical Systems, Springer',2023],
+['S. Singh, S. Badotra, N. A. Shelke','Chronic Disease Prediction Using Different Machine Learning Techniques','IEEE ICRITO',2024],
+['G. Borkhade, J. Singh, N. A. Shelke, K. Upreti, V. Kuwar, M. Tiwari','Optimizing Drug Discovery for Breast Cancer in a Laboratory Environment Using Machine Learning','IEEE WiSPNET',2024],
+['S. Bhati, J. Singh, N. A. Shelke, V. Nagda, H. Sahu, M. Bhatt','Enhancing Lung Cancer Detection Accuracy Through Ant Colony Optimization and Neural Network','IEEE INNOCOMP',2024],
+['J. Singh, N. A. Shelke, K. Upreti, P. Divakaran, N. Lingareddy, S. Deepika','Enhancing Patient Well-Being in Healthcare Through the Integration of IoT and Neural Network','IEEE INNOCOMP',2024],
+['J. Singh, N. A. Shelke, S. Ghosh, A. Nagasri, A. Yadav, M. Elangovan','Deep Learning Integration in Teletherapy for Modernizing Mental Health Support','IEEE WCONF',2024],
+['J. Singh, N. A. Shelke, K. Upreti, F. B. J. Saiyad, P. Divakaran, K. S. Madhukar','Deep Learning Advancements in E-Commerce Supply Chain Management','IEEE SEFET',2024],
+['M. Ravichand, J. Singh, N. A. Shelke, G. Ramesh, S. Srivastava, M. Elangovan','Evaluating the Efficacy of Deep Learning Models in Personalizing Treatment for Anxiety Disorders','IEEE CONIT',2024],
+['S. Jafri, J. Singh, N. A. Shelke, S. Upreti, M. Tiwari, M. Elangovan','Enhancing Supply Chain Trust in Industry 5.0 with an Integrated Blockchain Framework','Intelligent Computing and Communication Techniques, CRC Press',2025],
+['N. Passi, M. Raj, N. A. Shelke','A Review on Transformer Models: Applications, Taxonomies, Open Issues and Challenges','IEEE ASIANCON',2024],
+['J. Singh, N. A. Shelke, P. Masson, R. Agrawal, A. Sharma, A. Parashar','Enhancing Facial Expression Recognition with a Directional Attentive Neural Network','IEEE AIC',2024],
+['K. Jee, M. Hasan, N. A. Shelke, P. N. Kumar, S. C. Tiwari, S. Saxena','AI Strategies for Transforming the Banking Industry Through Enhanced Fraud Detection, Credit Crisis Management and Risk Mitigation','IEEE Global AI Summit',2024],
+['G. Kitukale, N. A. Shelke, R. Agrawal, N. Singh, S. Quamara, S. S. Kasana','Machine Learning-Driven Product Recommendations for Enhanced Shopping Cart Personalization','IEEE TEMSCON Asia-Pacific, Bali',2024],
+['S. K. Baberwal, N. A. Shelke, K. Anwar','Sentiment Analysis: An In-Depth Review of Current Insights, Challenges, and Open Issues','IEEE ICACCTech',2024],
+['M. Kumar, N. A. Shelke, J. Singh, K. N. Sharma, R. Sharma, R. Kumar','A Multimodal Deep Learning Approach for Advancing Liver Disease Diagnosis and Prognosis Prediction','IEEE ICICAT',2024],
+['S. K. Baberwal, N. A. Shelke, K. Anwar','Comparative Analysis of Deep Learning Models for Sentiment Analysis Using Twitter Data','IEEE ICAIQSA',2024],
+['S. B. S. Yadav, N. A. Shelke, J. Singh, D. Pandey','Advanced Machine Learning Approach for Cyber Attack Detection in Cloud Computing','IEEE IC3',2025],
+['K. S. Rajpoot, U. Saxena, N. A. Shelke, R. Agrawal','Revolutionizing Attendance Tracking: A Holistic Automated Facial Recognition System','IEEE ICAIHC',2025],
+['N. A. Shelke, Shubham, S. Srivastava, S. Jain','Adaptive Traffic Signal Control System for Vehicle Detection and Traffic Density Estimation','IEEE CISCT, Dehradun',2024],
+['N. A. Shelke, Shubham','CNN-Based Image Forgery Detection Using Sequential Deep Learning Architecture','IEEE MPCON',2025],
+['P. Tiwari, N. A. Shelke, P. Chandani','Automated EEG-Based Schizophrenia Detection Using CWT and VGG16-Based Deep Learning','IEEE AIMV',2025],
+['T. Singh, N. A. Shelke, J. Singh, R. Agarwal, K. Tuli, R. Agarwal','Deep Learning-Based Framework for Accurate Protein Tertiary Structure Prediction','IEEE CISES',2025],
+['A. Joshi, R. Agrawal, N. A. Shelke, A. S. Jadon','Effective Content Moderation: A Framework for Toxic Comment Analysis Using Machine Learning','IEEE NGISE',2025],
+['N. A. Shelke, S. Sharma, T. Rathoure, Y. Rautela','Unpaired Image-to-Image Translation with CycleGAN: An Expanded Review','IEEE ETCOM',2025],
+['M. Pathak, A. Bhardwaj, N. A. Shelke','GECT-VM: A Unified Graph-Cut-Based Framework for Energy, Communication and Time-Optimized VM Deployment in Software-Defined Cloud','IEEE IC3ECSBHI',2026],
+['P. S. Reddy, N. A. Shelke, N. Sharma, M. Kaur, K. Tuli, J. Singh','An Advanced Deep Learning Framework for Cyclone Early Warning Using Multi-Temporal Satellite Imagery','ICICC, Springer',2026],
+['N. Passi, N. A. Shelke','Multimodal Video Summarization with Modality-Attention Fusion and Hierarchical Transformer Reasoning','IEEE Smart Futuristic Technology',2026],
+['H. Sahu, N. A. Shelke, R. K. Vairagi, J. Singh','Hybrid CNN-RNN Architecture for Real-Time Seizure Prediction Using EEG Signal Analysis','IEEE ICICAT',2025]],
+non:[
+['N. A. Shelke, P. N. Chatur','A Survey on Various Digital Video Watermarking Schemes','IJCSET, Vol. 4, No. 12',2013],
+['N. A. Shelke, P. N. Chatur','Blind Robust Digital Video Watermarking Scheme Using Hybrid-Based Approach','IJCSIT, Vol. 5, No. 3',2014],
+['P. N. Chatur, N. A. Shelke','Robust Digital Video Watermarking Scheme Using Hybrid-Based Approach','IJPRET, Vol. 2, No. 8',2014],
+['N. A. Ardak, N. A. Shelke','Survey on Mosaic Images Creation','Int. J. of Current Engineering and Technology',2015],
+['S. S. Anthony, N. A. Shelke','A Survey of Filtering Systems for Online Social Networks','IJCST, Vol. 6, No. 1',2015],
+['N. A. Ardak, N. A. Shelke','Secret Fragment Visible Mosaic Scheme for Secure Transmission','IJSR, Vol. 4, No. 5',2015],
+['R. V. Kalbende, N. A. Shelke','Thunderstorms and Lightning Detection System Using Hybrid Approach','Int. J. of Current Engineering and Technology',2015],
+['S. J. Dhoble, N. A. Shelke','Investigative Research on Big Data: An Analysis','IJIRSET, Vol. 4, No. 6',2015],
+['S. S. Anthony, N. A. Shelke','Threshold-Based Filtering System for Online Social Networks','IJSR, Vol. 4, No. 10',2015],
+['R. Kalbende, N. A. Shelke','Optimized Thunderstorm and Lightning Detection System','IJSR, Vol. 6, No. 5',2017],
+['R. Kalbende, N. A. Shelke','A Novel Approach for Thunderstorm and Lightning Detection System','IJSR, Vol. 6, No. 7',2017]]};
+const cats=[['all','All'],['sci','SCI / SCIE journals','#e8452c'],['scopus','Scopus journals','#f7e463'],['conf','Conferences','#3b4fd8'],['non','Other journals','#4fc1c6']];
+const all=[];cats.slice(1).forEach(c=>P[c[0]].forEach(p=>all.push({c:c[0],a:p[0],t:p[1],v:p[2],y:p[3],n:p[4]||''})));
+all.sort((x,y)=>y.y-x.y);
+const tot=all.length;
+$('bar').innerHTML=cats.slice(1).map(c=>`<span style="width:${P[c[0]].length/tot*100}%;background:${c[2]}" title="${c[1]}: ${P[c[0]].length}"></span>`).join('');
+$('legend').innerHTML=cats.slice(1).map(c=>`<span><i style="background:${c[2]}"></i>${c[1]} — <b>${P[c[0]].length}</b></span>`).join('');
+let cur='all';
+$('tabs').innerHTML=cats.map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]==='all'}">${c[1]}<small>${c[0]==='all'?tot:P[c[0]].length}</small></button>`).join('');
+const hl=s=>esc(s).replace(/N\. A\. Shelke/g,'<mark>N. A. Shelke</mark>');
+function render(){
+  const q=$('q').value.trim().toLowerCase();
+  const list=all.filter(p=>(cur==='all'||p.c===cur)&&(!q||(p.a+' '+p.t+' '+p.v+' '+p.y).toLowerCase().includes(q)));
+  $('pubs').innerHTML=list.map(p=>`<li><span class="y">${p.y}</span><div><div class="t">${esc(p.t)}</div><div class="a">${hl(p.a)}</div><div class="v">${esc(p.v)}${p.n?`<span class="if">${esc(p.n)}</span>`:''}</div></div></li>`).join('');
+  $('none').style.display=list.length?'none':'block';
+}
+$('tabs').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;cur=b.dataset.c;document.querySelectorAll('#tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+$('q').addEventListener('input',render);
+render();
+
+/* talks: [date, topic, organiser] */
+const tk=[
+['28 Jul 2025','AI-Driven Sustainability Applications with Deep Learning Models','FDP, Chitkara University, Himachal Pradesh (online)'],
+['10 Apr 2025','Testing of Deep Learning Models in Clinical Applications','E&ICT Academy, NIT Warangal and NIT Kurukshetra; sponsored by MeitY'],
+['21 Dec 2024','Advanced Techniques for Medical Imaging','ATAL FDP, Maharaja Agrasen Institute of Technology, Delhi'],
+['21 Dec 2024','Hands-on with Hidden Markov Model Algorithms','PMADA-2024 workshop, NIT Kurukshetra'],
+['20 Dec 2024','Testing of Deep Learning Models in Clinical Applications','ATAL FDP, Maharaja Agrasen Institute of Technology, Delhi'],
+['Mar–Apr 2024','Data Understanding and Machine Learning','Corporate training, Samsung Display Noida'],
+['22 Mar 2024','Research on AI and Applied Research Areas','DREAMS Invited Speaker Series, LM Thapar School of Management'],
+['13 Jul 2023','Classification and Regression Models in Machine Learning','AMA Series, Analytics Vidhya'],
+['14 Apr 2023','Exploratory Data Analysis Using Matplotlib and Seaborn','DataHour Series, Analytics Vidhya'],
+['24 Mar 2023','Recent Impact of AI and ML in Global Education and Learning','ISTE Delhi Section and MAIT, Delhi'],
+['12 Dec 2022','Text Pre-processing Using NLTK and Python','DataHour Series, Analytics Vidhya'],
+['10 Oct 2022','Deep Convolutional Neural Networks for Image Recognition','DataHour Series, Analytics Vidhya'],
+['4–9 Jul 2022','Natural Language Processing','Thapar Summer School on ML and DL, TIET Patiala'],
+['13–24 Jun 2022','Machine Learning','Workshop on ML in Cyber Security, JUIT Waknaghat'],
+['26–27 Apr 2022','Python Programming','Techkriti Workshop, IIT Kanpur'],
+['','Recent Trends in ML and Linear Regression for Predictive Analysis','ICAR SC-SP Lecture Series, Punjab Agricultural University, Ludhiana'],
+['15 Feb 2022','Active Learning-Based Visual Computing','AICTE–ISTE FDP, MAIT Delhi'],
+['26–27 Apr 2021','Data Analytics with NumPy Library','Sipna College of Engineering, Amravati, with CSI'],
+['15 Mar 2021','Python Programming','AICTE STTP, MRSPTU Bathinda'],
+['25–29 Jan 2021','Introduction to Python Programming','TEQIP-III, RTU and Poornima College of Engineering, Jaipur'],
+['18–22 Jan 2021','Big Data Analytics','TEQIP-III, RTU and Arya College of Engineering & IT, Jaipur'],
+['11–15 Jan 2021','Intelligent Data Exploration and Analysis','TEQIP-III, RTU and Arya College of Engineering & Research Centre'],
+['26–30 Dec 2020','Artificial Intelligence and Its Applications','TEQIP-III, RTU and Arya Institute of Engineering, Jaipur'],
+['7–11 Dec 2020','Natural Language Processing Using Python','TEQIP-III, RTU and Compucom Institute, Jaipur'],
+['Sep–Oct 2020','Machine Learning with Python (23 sessions)','MeitY Capacity Building Centre in AI, Big Data and IoT for SC/ST'],
+['7–11 Sep 2020','Emerging Trends in Data Science','TEQIP-III, RTU and Rajasthan Institute of Engineering & Technology'],
+['1–5 Sep 2020','Natural Language Processing Using Python','TEQIP-III, RTU and Jaipur Engineering College'],
+['Jul 2019','Machine Learning and Deep Learning','Summer School, CSE Dept., TIET Patiala'],
+['Jul 2018','Machine Learning and Optimization (resource person)','CSE Dept., TIET Patiala']];
+let showAll=false;
+function talks(){$('talklist').innerHTML=(showAll?tk:tk.slice(0,8)).map(t=>`<li>${t[0]?`<span class="d">${t[0]}</span>`:''}<span class="h">${esc(t[1])}</span><span class="o">${esc(t[2])}</span></li>`).join('');$('more').textContent=showAll?'Show fewer':'Show all 29 sessions'}
+$('more').addEventListener('click',()=>{showAll=!showAll;talks()});
+talks();
+
+/* students */
+const phd=[['Ms. Nidhi Passi','Minutes of Meeting Summarization using Deep Neural Models'],['Ms. Shikha Singh','A Novel Framework to Detect and Localize Diabetic Retinopathy using Artificial Intelligence'],['Mr. Sumit Kumar Baberwal','Multimodal Emotion Detection using LLM Models'],['Ms. Priyanka Tiwari','Novel AI-Based Framework for Neurological Disorder Prediction'],['Ms. Monika Pathak','Topic to be finalised'],['Ms. Ritu Negi','AI-Driven Multi-Omics Data Analysis in Oncology']];
+$('phd').innerHTML=phd.map(r=>`<tr><td data-l="Scholar">${esc(r[0])}</td><td data-l="Thesis">${esc(r[1])}</td></tr>`).join('');
+const mt=[['Ms. Shaillaja Tripathi','Image Forgery Detection',2025],['Mr. Dhruv Singh','Real-Time Multimodal Emotion Detection',2025],['Ms. Vidisha Arvind','Anomaly Detection for Data Quality and Real-Time Alerts',2025],['Mr. Ashish Bharadwaj','Fake News Detection using Deep Learning Models',2024],['Ms. Raiska Kalbende','Thunderstorms and Lightning Detection System Using a Hybrid Approach (SGBAU)',2017],['Ms. Shareen Anthony','An Automated System to Filter Undesired Messages from OSN Walls (SGBAU)',2016],['Ms. Naya Ardak','Secure Image Transmission with Secret Fragment Visible Mosaic Images (SGBAU)',2015]];
+$('mtech').innerHTML=mt.map(r=>`<tr><td data-l="Student">${esc(r[0])}</td><td data-l="Thesis">${esc(r[1])}</td><td data-l="Year">${r[2]}</td></tr>`).join('');
+
+/* copy buttons */
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select text'}setTimeout(()=>b.textContent='Copy',1800)}));
+}
+</script>
+</body>
+</html>
